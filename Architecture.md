@@ -1,6 +1,6 @@
 The project architecture is based on a layered structure that combines a dynamic front-end, a robust back-end, and a database. This approach allows for a clear separation of responsibilities, facilitating maintenance, scalability, and integration of new features. The front-end, built with React, manages the user interface and interactions, while the back-end, developed in Python, handles the business logic and API requests. The database stores information about users, books, and the relationships between these entities.
 
-![BookQuest_Architecture](https://github.com/Bookquest-projects/documentation/blob/main/img/BookQuest_Architecture_v1.1.png)
+![BookQuest_Architecture](https://github.com/Bookquest-projects/documentation/blob/main/img/BookQuest_Architecture_V1.1.png)
 
 # Technologies
 
