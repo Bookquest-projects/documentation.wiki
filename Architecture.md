@@ -64,7 +64,21 @@ Deployment
 
 Stack
 
-- To be determined
+- [MSSQL](https://www.microsoft.com/en-us/sql-server/)
+
+Motivation
+
+We chose Microsoft SQL Server (MSSQL) as our database management system due to its robustness, performance, and compatibility with enterprise environments. MSSQL offers advanced transaction management and security features, making it a solid choice for our project’s needs.
+
+Deployment
+
+The database is deployed via Google Cloud SQL, a Platform as a Service (PaaS) solution that greatly simplifies the process of configuring and managing database instances. This cloud deployment approach allows us to leverage Google Cloud Platform’s (GCP) scalable and secure infrastructure while reducing maintenance overhead.
+
+Database interaction
+
+We use SQLAlchemy as the Object-Relational Mapping (ORM) tool to interact with the database. SQLAlchemy allows us to abstract SQL operations while maintaining maximum flexibility for executing complex queries. This abstraction layer also enhances code portability, ensuring that database changes are consistently reflected across the application.
+
+Data model
 
 More information about the database and its implementation can be found in the dedicated section, [Data model](https://github.com/Bookquest-projects/documentation/wiki/Data-model)
 
