@@ -19,36 +19,40 @@ There are two main types of user actors :
 - Visitor : A person who visits the site without being logged in. Can search for books and receive recommendations only based on the book searched for.
 - User : Visitor with an account and logged in. Can manage his library, add comments and receive personalized recommendations based on his reading preferences.
 
+Since the project had to be completed in a short time frame (3 weeks), we had to focus on certain functionalities. To distinguish these requirements from others, we use "must" for those that are required and "should" for those that are desired.
+
+
 ## Functional requirements
 
 ### User registration and account management
 
-- Visitors should be able to register with an email and password.
+- Visitors must be able to register with an username and a password.
 - Users should be able to recover forgotten passwords by email.
 - Users should be able to change their password.
-- Stored password should be encrypted with Argon2id algorithm.
+- Stored password must be encrypted with Argon2id algorithm.
 
 ### Book search
 
-- Visitors should be able to scan an ISBN from their phone.
-- Visitors should be able to send a photo for ISBN identification.
-- Visitors should be able to type an ISBN or a title for search.
-- The system should extract the ISBN from the images using OCR and/or a barcode scanner.
-- The website should return an error to the visitor if the ISBN cannot be recognized or is incorrect.
-- The website should display detailed information for the book associated to the searched ISBN or title.
-- The website should display a list of books by the same author as the searched book.
+- Visitors must be able to scan an ISBN from their phone.
+- Visitors must be able to send a photo for ISBN identification.
+- Visitors must be able to type an ISBN for search.
+- Visitors should be able to type an author or a title for search.
+- The system must extract the ISBN from the images using OCR and/or a barcode scanner.
+- The website must return an error to the visitor if the ISBN cannot be recognized or is incorrect.
+- The website must display detailed information for the book associated to the searched ISBN.
+- The website must display a list of books by the same author as the searched book.
 - The website should display a list of books from the same series as the searched book.
-- The website should display a list of recommended books based on the searched book.
+- The website must display a list of recommended books based on the searched book.
 
 ### Book management
 
-- Users should be able to add the searched book to their readings.
-- Users should be able to add the searched book to one of their bookshelf.
+- Users must be able to add the searched book to their readings.
+- Users must be able to add the searched book to one of their bookshelf.
 - Users should be able to rate the reading of the searched book.
 - Users should be able to mark the reading of the searched book as owned.
-- Users should be able to mark the reading of the searched book as favorite.
+- Users must be able to mark the reading of the searched book as favorite.
 - Users should be able to comment the reading of the searched book.
-- Users should be able to access all their readings through a dedicated page.
+- Users must be able to access all their readings through a dedicated page.
 
 ## Non functional requirements
 
