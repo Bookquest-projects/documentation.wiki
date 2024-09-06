@@ -29,7 +29,8 @@ Since the project had to be completed in a short time frame (3 weeks), we had to
 - Visitors must be able to register with an username and a password.
 - Users should be able to recover forgotten passwords by email.
 - Users should be able to change their password.
-- Stored password must be encrypted with Argon2id algorithm.
+- Stored password must be hashed with Argon2id algorithm.
+- Users should be able to delete their account.
 
 ### Book search
 
