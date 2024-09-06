@@ -5,4 +5,4 @@
 * [Data model](https://github.com/Bookquest-projects/documentation/wiki/Data-model)
 * [Endpoints](https://github.com/Bookquest-projects/documentation/wiki/Api-endpoints)
 * [Contributing guidelines](https://github.com/Bookquest-projects/documentation/wiki/Contributing)
-* [User manual](https://github.com/Bookquest-projects/documentation/wiki/User-manual)
+* [Local installation](https://github.com/Bookquest-projects/documentation/wiki/Local-installation)
