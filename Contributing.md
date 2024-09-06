@@ -50,6 +50,7 @@ Closes #456
 
 To ensure consistency and optimal quality in the code, we have established the following coding rules:
 
+## Backend
 1. **Code style**:  
    - We use `flake8` as a linter to maintain a uniform code style.  
    - Ensure that your code passes without `flake8` errors before submitting a Pull Request.
@@ -83,5 +84,28 @@ To ensure consistency and optimal quality in the code, we have established the f
    - Comment on complex sections of code, such as algorithms or specific data manipulations.
 
 8. **Tests**:  
+   - If you add a new feature or fix a bug, make sure to add or modify the corresponding tests.  
+   - Tests should be clear and cover important use cases.
+
+## Frontend
+1. **Code style**:  
+   - We use `eslint` and `prettier` as a linter and format tool to maintain a uniform code style.  
+   - Ensure that your code passes without `eslint` errors before submitting a Pull Request.
+   - You can use `yarn lint` that should automatically resolve or find formatting issues.
+
+2. **Imports**:
+   - It's recommended to follow alphabetical order within each import group and regroup them by type.
+
+3. **Commit message format**:  
+   - Each commit must follow the conventions defined in the [Commit Message Format](#commit-message-format) section.
+
+4. **Naming variables and functions**:  
+   - Use clear and explicit English names for variables, functions, and classes.  
+   - Avoid abbreviations that are not common or explicit.
+
+5. **Comments and documentation**:
+   - Comment on complex sections of code, such as algorithms or specific data manipulations.
+
+6. **Tests**:  
    - If you add a new feature or fix a bug, make sure to add or modify the corresponding tests.  
    - Tests should be clear and cover important use cases.
