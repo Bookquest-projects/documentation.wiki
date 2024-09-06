@@ -2,19 +2,25 @@ We encourage everyone to contribute to our project, whether by reporting bugs, s
 
 # Contributing workflow
 
+We use **GitHub Flow** to manage contributions. Here’s an overview of the steps to follow to contribute to our project:
 
+1. **Fork the repository**: Create a copy of our repository on your own GitHub account.
+2. **Create a branch**: From the main branch, create a new descriptive branch for your changes. For example: `fix/bug-login` or `feature/authentication`.
+3. **Make your changes**: Implement the necessary changes in your branch. Make sure to follow the coding style rules defined in this project.
+4. **Commit your changes**: Commit your changes with a clear commit message following the commit message formatting guidelines.
+5. **Open a Pull Request (PR)**: Submit a PR to have your contribution reviewed. In the PR description, explain your changes and reference any relevant GitHub issues if applicable.
+6. **Collaborate on the PR**: Respond to feedback, make adjustments if necessary, and wait for approval.
+7. **Merge**: Once the PR is approved, it will be merged into the main branch.
 
-github flow :)
+This simple workflow helps manage contributions efficiently while ensuring code quality.
 
 
 
 # Commit message format
 
-Afin de garder une meilleure lisibilité des différentes modifications, un formattage des messages de commit est demandée. Chaque commit doit donc utilisé l'un des prefixes suivants, avant un court message rédigé en anglais, au présent. En cas de besoin un commit message body peut être utilisé pour détailler les modifications.  Si un commit est related à une issue GitHub, une référence doit y être indiquée. Header, corps de  texte et footer 
+In order to make the various modifications easier to read, the commit messages must be formatted. Each commit must therefore use one of the following prefixes, before a short message written in English, in the present tense. If necessary, a commit message body can be used to detail the modifications.  If a commit is related to a GitHub issue, a reference must be indicated there. Header, body and footer 
 
-
-
-Les prefixes sont les suivants :
+The prefixes are as follows :
 
 - **feat**: New feature
 - **fix**: Bug fix
@@ -27,7 +33,7 @@ Les prefixes sont les suivants :
 
 
 
-Exemple complet de commit :
+Complete example of a commit :
 
 ```
 feat: implement token-based authentication
@@ -42,4 +48,40 @@ Closes #456
 
 # Coding rules
 
-check back later, we will populate this soon
+To ensure consistency and optimal quality in the code, we have established the following coding rules:
+
+1. **Code style**:  
+   - We use `flake8` as a linter to maintain a uniform code style.  
+   - Ensure that your code passes without `flake8` errors before submitting a Pull Request.
+
+2. **Maximum line length**:  
+   - The maximum line length is **79 characters**.  
+   - If a line is too long, make sure to break it correctly, for example, using parentheses to continue a statement across multiple lines.
+
+3. **Spacing and blank lines**:
+   - **Blank lines before a class declaration**: There must be **two blank lines** before each class declaration to ensure clear visual separation.
+   - **Blank line before a function declaration**: There must be **one blank line** before each new function declaration.
+   - **Blank line after a class or function declaration**: There must be **one blank line** after the declaration of a function or class to visually separate code blocks.
+   - **Blank line at the end of the file**: Each file must end with **one blank line**. This prevents issues in certain Git versions and maintains proper coding conventions.
+
+4. **Imports**:
+   - Imports should be grouped logically:  
+     - First, **standard libraries**.  
+     - Then, **third-party libraries**.  
+     - Finally, **internal modules** from the project.  
+   - It's recommended to follow alphabetical order within each import group.
+
+5. **Commit message format**:  
+   - Each commit must follow the conventions defined in the [Commit Message Format](#commit-message-format) section.
+
+6. **Naming variables and functions**:  
+   - Use clear and explicit English names for variables, functions, and classes.  
+   - Avoid abbreviations that are not common or explicit.
+
+7. **Comments and documentation**:
+   - Use **docstrings** to document public classes and functions.
+   - Comment on complex sections of code, such as algorithms or specific data manipulations.
+
+8. **Tests**:  
+   - If you add a new feature or fix a bug, make sure to add or modify the corresponding tests.  
+   - Tests should be clear and cover important use cases.
