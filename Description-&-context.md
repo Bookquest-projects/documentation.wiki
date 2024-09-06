@@ -65,3 +65,12 @@ Since the project had to be completed in a short time frame (3 weeks), we had to
 - The website should support English and allow for easy addition of other languages in the future.
 - The system should periodically check that the book data stored is up to date.
 - The system should be scalable and should be able to handle 10 simultaneous users.
+
+# Mockups and Design System
+We used **Figma** for both:
+
+- **Mockups:** Creating detailed visual representations of our product's interface, including layout, design elements, and user interactions.
+  
+- **Design System:** Establishing a cohesive and reusable set of UI components, guidelines, and styles to ensure consistency across the product.
+
+[Figma page](https://www.figma.com/design/DZ5EC0GXEDrWcTVrVEw8YY/Low-fi-Wireframe-Template-(Community)?node-id=123-0&node-type=CANVAS&t=6fLJbqJ9zDzkSEKb-0)
