@@ -21,9 +21,7 @@ Testing
 
 Deployment
 
-- To be determined
-
-
+- Google cloud, Cloud Run + Compute Engine
 
 ## Back-end
 
@@ -31,24 +29,9 @@ Stack
 
 - [Flask v3.0.3](https://flask.palletsprojects.com/en/3.0.x/)
 - [Opencv-python-headless v4.10.0.84](https://pypi.org/project/opencv-python-headless/)
-- [Pyzbar v0.1.8](https://pypi.org/project/pyzbar/)
-- [Requests v2.32.3](https://pypi.org/project/requests/)
-- [Flake8 v7.1.1](https://pypi.org/project/flake8/)
-- [Flask-Cors v4.0.1](https://pypi.org/project/Flask-Cors/)
-- [Numpy >= v1.23.5](https://pypi.org/project/numpy/)
-- [Torch v2.4.0](https://pypi.org/project/torch/)
-- [Torchvision v0.19.0](https://pypi.org/project/torchvision/)
 - [Easyocr v1.7.1](https://pypi.org/project/easyocr/)
 - [Flask-JWT-Extended v4.6.0](https://pypi.org/project/Flask-JWT-Extended/)
-- [Python-Dotenv v1.0.1](https://pypi.org/project/python-dotenv/)
-- [Mysqlclient v2.2.4](https://pypi.org/project/mysqlclient/)
-- [Argon2-Cffi v23.1.0](https://pypi.org/project/argon2-cffi/)
 - [SQLAlchemy ~= v2.0.7](https://pypi.org/project/SQLAlchemy/)
-- [Sqlalchemy-Pytds v1.0.1](https://pypi.org/project/sqlalchemy-pytds/)
-- [Werkzeug ~= v3.0.4](https://pypi.org/project/Werkzeug/)
-- [Scikit-Learn v1.5.1](https://pypi.org/project/scikit-learn/)
-- [Pandas v2.2.2](https://pypi.org/project/pandas/)
-- [Langid v1.1.6](https://pypi.org/project/langid/)
 
 Testing
 
@@ -56,8 +39,7 @@ Testing
 
 Deployment
 
-- To be determined
-
+- Google cloud, Cloud Run + Compute Engine
 
 
 ## Database
