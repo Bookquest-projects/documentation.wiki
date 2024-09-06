@@ -1,7 +1,6 @@
-# API
 All developed endpoints are included in this section. Each type of endpoint has its own file in the backend repository to help structure the folders and regroup similar calls.
 
-#### Auth
+## Auth
 
 <details>
  <summary><code>POST</code> <code><b>/auth/login</b></code></summary>
@@ -71,7 +70,7 @@ All developed endpoints are included in this section. Each type of endpoint has 
 
 ------------------------------------------------------------------------------------------
 
-#### Books
+## Books
 
 <details>
  <summary><code>POST</code> <code><b>/books/scan</b></code></summary>
@@ -229,7 +228,7 @@ All developed endpoints are included in this section. Each type of endpoint has 
 
 ------------------------------------------------------------------------------------------
 
-#### Bookshelf
+## Bookshelf
 
 <details>
  <summary><code>GET</code> <code><b>/bookshelf</b></code></summary>
@@ -277,7 +276,7 @@ None
 
 ------------------------------------------------------------------------------------------
 
-#### Review
+## Review
 
 <details>
  <summary><code>GET</code> <code><b>/reviews/{isbn}</b></code></summary>
